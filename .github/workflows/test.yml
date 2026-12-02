@@ -1,7 +1,15 @@
 name: Test
 on: push
 jobs:
-  t:
+  ubuntu:
     runs-on: ubuntu-latest
     steps:
-      - run: echo hello-from-runner
+      - run: echo hi-ubuntu
+  mac13:
+    runs-on: macos-13
+    steps:
+      - run: echo hi-mac13
+  mac15:
+    runs-on: macos-15
+    steps:
+      - run: echo hi-mac15
